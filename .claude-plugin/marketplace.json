@@ -1,0 +1,13 @@
+{
+  "name": "nuvoton-agentic-skills",
+  "owner": {
+    "name": "aarzhoca"
+  },
+  "plugins": [
+    {
+      "name": "nuvoton-agentic-skills",
+      "source": "./",
+      "description": "Unofficial community agent skills for Nuvoton NuMicro development (M55M1, M467)."
+    }
+  ]
+}

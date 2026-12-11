@@ -12,3 +12,24 @@ jobs:
         with:
           python-version: "3.12"
       - run: python tools/validate.py
+      - name: JSON manifests parse
+        run: |
+          for f in .claude-plugin/plugin.json .claude-plugin/marketplace.json .codex-plugin/plugin.json; do
+            python -m json.tool "$f" > /dev/null
+          done
+      - name: Secrets scan
+        run: |
+          if grep -rEI --exclude-dir=.git \
+            -e '-----BEGIN [A-Z ]*PRIVATE KEY-----' \
+            -e 'ghp_[A-Za-z0-9]{36}' \
+            -e 'github_pat_[A-Za-z0-9_]{50,}' \
+            -e 'AKIA[0-9A-Z]{16}' \
+            -e 'sk-[A-Za-z0-9]{32,}' .; then
+            echo "Possible secret found"; exit 1
+          fi
+      - name: Script scan (flag network download-and-exec)
+        run: |
+          if grep -rEIn --include='*.py' --include='*.sh' --include='*.ps1' \
+            -e 'curl[^|]*\|\s*(sh|bash)' -e 'Invoke-Expression' -e 'iex\s' skills tools; then
+            echo "Review flagged script lines"; exit 1
+          fi
