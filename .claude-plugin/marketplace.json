@@ -3,11 +3,18 @@
   "owner": {
     "name": "aarzhoca"
   },
+  "metadata": {
+    "description": "Unofficial community agent skills for Nuvoton NuMicro development."
+  },
   "plugins": [
     {
-      "name": "nuvoton-agentic-skills",
+      "name": "nuvoton-core-skills",
+      "description": "Unofficial community skills for Nuvoton NuMicro (M55M1, M467): BSP setup, with build/flash, pin-clock and troubleshooting planned.",
       "source": "./",
-      "description": "Unofficial community agent skills for Nuvoton NuMicro development (M55M1, M467)."
+      "strict": false,
+      "skills": [
+        "./skills/nuvoton-core/nuvoton-bsp-setup"
+      ]
     }
   ]
 }

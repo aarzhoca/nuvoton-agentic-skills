@@ -14,7 +14,7 @@ jobs:
       - run: python tools/validate.py
       - name: JSON manifests parse
         run: |
-          for f in .claude-plugin/plugin.json .claude-plugin/marketplace.json .codex-plugin/plugin.json; do
+          for f in .claude-plugin/marketplace.json .codex-plugin/plugin.json; do
             python -m json.tool "$f" > /dev/null
           done
       - name: Secrets scan

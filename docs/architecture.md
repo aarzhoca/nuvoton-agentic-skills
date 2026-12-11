@@ -38,4 +38,5 @@ nuvoton-agentic-skills/
 
 ## Open technical points (verify in Phase 1)
 - Whether Claude Code discovers skills nested under category folders, or the plugin manifest must list each path. Fallback: flat `skills/` with category prefix in the name, or `tools/build.py` flattens for packaging.
-- Exact manifest schemas for `.claude-plugin` and `.codex-plugin`; validate with the vendors' own tooling.
+- Claude marketplace follows TI's pattern: one plugin per category in `.claude-plugin/marketplace.json`, `"strict": false`, and an explicit `skills` list of each skill folder (no `plugin.json`). The first attempt (root plugin with category directories) was installable but not found in plugin discovery.
+- `.codex-plugin` schema is untested; validate with OpenAI's tooling.
