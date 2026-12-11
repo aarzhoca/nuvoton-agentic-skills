@@ -9,11 +9,14 @@
   "plugins": [
     {
       "name": "nuvoton-core-skills",
-      "description": "Unofficial community skills for Nuvoton NuMicro (M55M1, M467): BSP setup, with build/flash, pin-clock and troubleshooting planned.",
+      "description": "Unofficial community skills for Nuvoton NuMicro (M55M1, M467): BSP setup, build and flash, pin and clock configuration, troubleshooting.",
       "source": "./",
       "strict": false,
       "skills": [
-        "./skills/nuvoton-core/nuvoton-bsp-setup"
+        "./skills/nuvoton-core/nuvoton-bsp-setup",
+        "./skills/nuvoton-core/nuvoton-build-flash",
+        "./skills/nuvoton-core/nuvoton-pin-clock",
+        "./skills/nuvoton-core/nuvoton-troubleshoot"
       ]
     }
   ]

@@ -9,3 +9,10 @@
 7. [ ] Verify and finalize `.claude-plugin/marketplace.json` and `.codex-plugin/plugin.json`; test install locally.
 8. [x] Add CI running validate plus a secrets/script scan on each PR. *(validate wired; secrets scan to add)*
 9. [ ] Release v0.1: quick-start README in English and Chinese, then run the pilot.
+
+## Phase 2 status
+- [x] `nuvoton-build-flash` drafted (detect_toolchain.py, parse_build_log.py); commands UNVERIFIED.
+- [x] `nuvoton-pin-clock` drafted (find_symbol.py to verify BSP names); NuTool usage UNVERIFIED.
+- [x] `nuvoton-troubleshoot` drafted.
+- [ ] Run each skill on a real M467 / M55M1 board and replace UNVERIFIED items.
+- [ ] Grow evals from 15 to 20 prompts and record results per agent.

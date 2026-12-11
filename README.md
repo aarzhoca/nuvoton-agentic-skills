@@ -12,7 +12,7 @@ The layout and packaging follow [TI Agentic Skills](https://github.com/TexasInst
 
 | Component | Status | Notes |
 |---|---|---|
-| Core skills (`nuvoton-core-skills`) | Preview | `nuvoton-bsp-setup` only; commands are `UNVERIFIED` until run on real boards |
+| Core skills (`nuvoton-core-skills`) | Preview | `nuvoton-bsp-setup`, `nuvoton-build-flash`, `nuvoton-pin-clock`, `nuvoton-troubleshoot`; commands are `UNVERIFIED` until run on real boards |
 | Peripheral recipes (PWM, ADC, UART, CAN, USB) | Planned | Phase 2 |
 | Edge AI skills (`m55m1-model-deploy`, `m55m1-benchmark`) | Planned | Phase 3 |
 | Nuvoton documentation MCP server | Planned (v0.2) | Not available yet; see [MCP](#mcp-documentation-server) |
